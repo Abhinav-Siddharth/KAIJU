@@ -1,0 +1,1 @@
+{"name":"kaiju-intern","version":"2.0.0","private":true,"scripts":{"build":"node build.mjs","test":"node --test test/*.test.cjs && node --expose-gc test/sim.cjs","qa":"node --expose-gc test/sim.cjs"},"engines":{"node":">=20"}}

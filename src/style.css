@@ -1,0 +1,8 @@
+@font-face{font-family:Lilita;src:url(Lilita.ttf)}
+@font-face{font-family:Barlow;src:url(Barlow.ttf)}
+@font-face{font-family:Signs;src:url(Signs.ttf)}
+*{margin:0;box-sizing:border-box;user-select:none;-webkit-user-select:none;touch-action:none;-webkit-touch-callout:none}
+body{background:#8ed6fc;overflow:hidden}
+canvas{display:block;position:fixed;inset:0;width:100%;height:100%;outline:0}
+#problem{position:absolute;inset:32% 10% auto;padding:22px;color:#fff9e9;background:#182642;font:24px Barlow,sans-serif;text-align:center}
+@font-face{font-family:Money;src:url(Money.ttf)}
